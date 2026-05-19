@@ -1,0 +1,9 @@
+{
+  "name":"RefundRescue",
+  "short_name":"RefundRescue",
+  "start_url":"/",
+  "display":"standalone",
+  "background_color":"#08111f",
+  "theme_color":"#67e8f9",
+  "description":"Free refund letter generator and consumer money recovery templates."
+}

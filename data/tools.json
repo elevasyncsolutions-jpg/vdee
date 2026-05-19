@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "overdraft-fee-refund-letter-generator",
+    "name": "Overdraft Fee Refund Letter Generator",
+    "intent": "Get an overdraft fee refunded by sending a polite bank fee refund request.",
+    "category": "Banking Fees",
+    "pain": "Unexpected overdraft fees can stack quickly, especially when one small payment triggers multiple charges.",
+    "recoverable": "$25-$140",
+    "keywords": ["overdraft fee refund letter", "bank fee refund request", "overdraft fee waiver", "refund overdraft charge"],
+    "fields": ["Bank name", "Fee amount", "Account type", "Charge date", "Reason the fee should be waived"],
+    "template": "I am requesting a refund of the overdraft fee charged to my account. The fee appears to have resulted from {reason}. I value my relationship with {company} and would appreciate a one-time courtesy refund of {amount}. Please review the account history and confirm whether the fee can be reversed.",
+    "checklist": ["Screenshot of fee", "Recent account activity", "Proof of deposit timing", "Any prior customer history"],
+    "faq": [
+      ["Can banks refund overdraft fees?", "Many banks may refund or waive overdraft fees as a courtesy, especially for first-time issues or timing mistakes."],
+      ["What should I include in an overdraft refund request?", "Include the fee amount, charge date, account type, reason for the request, and a polite request for a one-time courtesy reversal."]
+    ]
+  },
+  {
+    "slug": "late-fee-waiver-letter-generator",
+    "name": "Late Fee Waiver Letter Generator",
+    "intent": "Create a late fee waiver request for bills, credit cards, rent, loans, or utilities.",
+    "category": "Late Fees",
+    "pain": "A late fee can happen from a processing delay, bank issue, billing mistake, or one-time emergency.",
+    "recoverable": "$15-$250",
+    "keywords": ["late fee waiver letter", "late payment fee refund", "waive late fee request", "late fee dispute letter"],
+    "fields": ["Company name", "Fee amount", "Payment date", "Due date", "Reason for delay"],
+    "template": "I am writing to request a waiver of the late fee applied to my account. The payment was delayed because {reason}. I made the payment on {paymentDate} and ask that {company} review the account and waive the {amount} late fee as a courtesy.",
+    "checklist": ["Payment confirmation", "Due date notice", "Bank proof", "Previous on-time payment history"],
+    "faq": [
+      ["Do late fee waiver letters work?", "They can work when the request is specific, polite, and supported by payment proof or a clear explanation."],
+      ["Should I mention my payment history?", "Yes. A record of on-time payments can strengthen the request."]
+    ]
+  },
+  {
+    "slug": "subscription-refund-letter-generator",
+    "name": "Subscription Refund Letter Generator",
+    "intent": "Request a refund for unwanted, forgotten, duplicate, or unauthorized subscription charges.",
+    "category": "Subscriptions",
+    "pain": "Recurring subscriptions are easy to forget, and many people notice charges only after renewal.",
+    "recoverable": "$9-$300",
+    "keywords": ["subscription refund letter", "cancel subscription refund request", "unwanted subscription charge", "recurring charge refund template"],
+    "fields": ["Service name", "Charge amount", "Charge date", "Cancellation attempt", "Reason for refund"],
+    "template": "I am requesting a refund for the subscription charge from {company}. The charge of {amount} on {chargeDate} should be reviewed because {reason}. Please cancel any future billing and confirm the refund status in writing.",
+    "checklist": ["Receipt or billing email", "Cancellation screenshot", "Account email", "Transaction ID"],
+    "faq": [
+      ["Can I get a refund for a subscription renewal?", "Some companies provide refunds for recent renewals, accidental charges, duplicate billing, or unclear cancellation flows."],
+      ["What if the company refuses?", "You can send a follow-up, request escalation, or contact your payment provider if the charge was unauthorized or not disclosed clearly."]
+    ]
+  },
+  {
+    "slug": "gym-membership-cancellation-letter",
+    "name": "Gym Membership Cancellation Letter Generator",
+    "intent": "Cancel a gym membership and request refund or confirmation of no future billing.",
+    "category": "Memberships",
+    "pain": "Gym cancellations often become frustrating when billing continues after a cancellation attempt.",
+    "recoverable": "$20-$500",
+    "keywords": ["gym cancellation letter", "gym membership refund request", "cancel gym membership template", "stop gym billing letter"],
+    "fields": ["Gym name", "Member ID", "Billing amount", "Cancellation date", "Reason"],
+    "template": "Please cancel my gym membership with {company} effective immediately. My member/account ID is {memberId}. I also request a refund or reversal of any charge after my cancellation request, including {amount}, because {reason}. Please confirm cancellation and that no future billing will occur.",
+    "checklist": ["Membership agreement", "Cancellation email", "Billing statement", "Member ID"],
+    "faq": [
+      ["How do I cancel a gym membership in writing?", "State your account details, cancellation date, request confirmation, and ask for no future charges."],
+      ["Can I ask for a gym refund?", "Yes, especially if billing continued after cancellation or the terms were unclear."]
+    ]
+  },
+  {
+    "slug": "airline-refund-letter-generator",
+    "name": "Airline Refund Letter Generator",
+    "intent": "Request an airline refund for canceled flights, baggage fees, delays, schedule changes, or duplicate charges.",
+    "category": "Travel Refunds",
+    "pain": "Travel refunds can stall when customers do not provide flight details, proof, and a clear refund request.",
+    "recoverable": "$30-$1,200",
+    "keywords": ["airline refund letter", "flight refund request template", "baggage fee refund letter", "airline compensation request"],
+    "fields": ["Airline", "Booking reference", "Flight date", "Amount", "Reason"],
+    "template": "I am requesting a refund from {company} for booking reference {bookingRef}. The charge or issue occurred on {chargeDate}. I am requesting refund of {amount} because {reason}. Please review the attached evidence and confirm the refund timeline.",
+    "checklist": ["Booking reference", "Boarding pass", "Cancellation notice", "Receipts", "Screenshots of airline messages"],
+    "faq": [
+      ["What details should an airline refund request include?", "Include booking reference, flight number/date, passenger name, amount requested, and reason."],
+      ["Can I request a baggage fee refund?", "Yes, especially for lost, delayed, duplicate, or improperly charged baggage fees."]
+    ]
+  },
+  {
+    "slug": "hotel-deposit-refund-letter",
+    "name": "Hotel Deposit Refund Letter Generator",
+    "intent": "Request a hotel deposit refund or dispute unexplained hotel charges.",
+    "category": "Travel Refunds",
+    "pain": "Hotel deposits and incidental holds can remain unresolved unless the guest sends a clear written request.",
+    "recoverable": "$50-$700",
+    "keywords": ["hotel deposit refund letter", "hotel incidental charge dispute", "hotel refund request template", "hotel damage deposit refund"],
+    "fields": ["Hotel name", "Stay dates", "Deposit amount", "Booking number", "Reason"],
+    "template": "I am requesting the return of my hotel deposit from {company}. My booking/reference number is {bookingRef}, and my stay dates were {stayDates}. The deposit or charge of {amount} should be refunded because {reason}. Please provide a written explanation if any portion is being withheld.",
+    "checklist": ["Hotel receipt", "Booking confirmation", "Checkout proof", "Photos of room condition", "Card statement"],
+    "faq": [
+      ["How long do hotel deposits take to return?", "Timing varies by hotel and card issuer, but a written request helps create a clear record."],
+      ["Can I dispute hotel incidental charges?", "Yes. Ask for itemized proof and provide your booking details and evidence."]
+    ]
+  },
+  {
+    "slug": "medical-bill-dispute-letter-generator",
+    "name": "Medical Bill Dispute Letter Generator",
+    "intent": "Dispute a medical bill error, duplicate charge, insurance mismatch, or unclear healthcare invoice.",
+    "category": "Medical Bills",
+    "pain": "Medical bills are often confusing, and errors can remain unpaid or unresolved without a clear dispute request.",
+    "recoverable": "$50-$5,000+",
+    "keywords": ["medical bill dispute letter", "hospital bill dispute template", "medical billing error letter", "request itemized medical bill"],
+    "fields": ["Provider name", "Bill amount", "Account number", "Date of service", "Dispute reason"],
+    "template": "I am disputing the medical bill from {company} for account/reference {accountNumber}. The amount in question is {amount} for service date {chargeDate}. I request an itemized bill, review of coding and insurance processing, and written explanation because {reason}. Please pause collections while this dispute is reviewed.",
+    "checklist": ["Medical bill", "Insurance EOB", "Provider statement", "Date of service", "Prior authorization or payment proof"],
+    "faq": [
+      ["Can I request an itemized medical bill?", "Yes. Asking for an itemized bill can help identify duplicate charges, coding errors, or insurance processing problems."],
+      ["Should I ask them to pause collections?", "If the bill is disputed, requesting a pause during review can help protect your position, but policies vary."]
+    ]
+  },
+  {
+    "slug": "security-deposit-demand-letter-generator",
+    "name": "Security Deposit Demand Letter Generator",
+    "intent": "Create a security deposit demand letter for renters asking a landlord to return a withheld deposit.",
+    "category": "Renters",
+    "pain": "Renters often lose hundreds or thousands when a deposit is withheld without a clear itemized explanation.",
+    "recoverable": "$300-$3,000+",
+    "keywords": ["security deposit demand letter", "landlord deposit refund letter", "tenant demand letter", "rental deposit refund template"],
+    "fields": ["Landlord name", "Deposit amount", "Move-out date", "Rental address", "Reason deposit should be returned"],
+    "template": "I am requesting return of my security deposit for {rentalAddress}. I moved out on {moveOutDate}, and the deposit amount was {amount}. I request return of the deposit or a written itemized explanation for any deductions because {reason}. Please respond in writing.",
+    "checklist": ["Lease agreement", "Move-out photos", "Deposit receipt", "Forwarding address", "Landlord messages", "Itemized deduction statement"],
+    "faq": [
+      ["What is a security deposit demand letter?", "It is a written request asking the landlord to return the deposit or provide a clear itemized deduction explanation."],
+      ["Is this legal advice?", "No. The generator creates an educational template. Tenants should check local rules or consult a qualified professional for legal advice."]
+    ]
+  },
+  {
+    "slug": "warranty-claim-appeal-letter-generator",
+    "name": "Warranty Claim Appeal Letter Generator",
+    "intent": "Appeal a denied warranty claim and request repair, replacement, or refund.",
+    "category": "Warranty Claims",
+    "pain": "Warranty claims are often denied because the first request lacks proof, purchase details, or a clear remedy request.",
+    "recoverable": "$40-$2,000+",
+    "keywords": ["warranty claim appeal letter", "denied warranty claim template", "warranty refund request", "product replacement request letter"],
+    "fields": ["Company name", "Product name", "Purchase date", "Amount", "Problem"],
+    "template": "I am appealing the warranty decision for my {productName} purchased on {purchaseDate}. I request review of the denial and a remedy of repair, replacement, or refund of {amount} because {reason}. I have included proof of purchase and supporting evidence.",
+    "checklist": ["Receipt", "Warranty terms", "Product serial number", "Photos/video of defect", "Prior support messages"],
+    "faq": [
+      ["Can I appeal a denied warranty claim?", "Yes. A stronger appeal usually includes proof of purchase, warranty terms, defect evidence, and a specific remedy request."],
+      ["What remedy should I request?", "Common remedies include repair, replacement, store credit, or refund, depending on the product and terms."]
+    ]
+  },
+  {
+    "slug": "chargeback-dispute-letter-generator",
+    "name": "Chargeback Dispute Letter Generator",
+    "intent": "Create a chargeback dispute letter for unauthorized, duplicate, undelivered, or misrepresented purchases.",
+    "category": "Payment Disputes",
+    "pain": "Payment disputes need clear evidence and a precise explanation to avoid delays or denials.",
+    "recoverable": "$20-$5,000+",
+    "keywords": ["chargeback dispute letter", "credit card dispute letter", "unauthorized charge dispute", "duplicate charge refund letter"],
+    "fields": ["Card issuer", "Merchant", "Charge amount", "Transaction date", "Dispute reason"],
+    "template": "I am disputing the charge from {merchant} in the amount of {amount} on {chargeDate}. The charge should be reversed because {reason}. Please investigate the transaction, review the attached evidence, and confirm the dispute status in writing.",
+    "checklist": ["Card statement", "Merchant receipt", "Order confirmation", "Delivery proof or non-delivery evidence", "Messages with merchant"],
+    "faq": [
+      ["What qualifies for a chargeback?", "Common reasons include unauthorized charges, duplicate billing, non-delivery, wrong item, or misrepresented goods or services."],
+      ["Should I contact the merchant first?", "Often yes, unless the charge was unauthorized or fraudulent. Keep proof of any contact attempts."]
+    ]
+  },
+  {
+    "slug": "rent-increase-response-letter-generator",
+    "name": "Rent Increase Response Letter Generator",
+    "intent": "Respond to a rent increase by requesting clarification, negotiation, or more time.",
+    "category": "Renters",
+    "pain": "A rent increase can create sudden financial pressure, and a written response helps tenants negotiate clearly.",
+    "recoverable": "Negotiation / savings",
+    "keywords": ["rent increase response letter", "rent increase negotiation letter", "landlord rent increase letter response", "tenant rent negotiation template"],
+    "fields": ["Landlord name", "Current rent", "New rent", "Effective date", "Request"],
+    "template": "I am responding to the rent increase notice for {rentalAddress}. The current rent is {currentRent}, and the proposed new rent is {newRent} effective {effectiveDate}. I would like to request {reason}. Please confirm the details in writing so I can plan accordingly.",
+    "checklist": ["Lease agreement", "Rent increase notice", "Payment history", "Comparable rents", "Maintenance records"],
+    "faq": [
+      ["Can I negotiate a rent increase?", "Many tenants can ask for negotiation, phased increases, repairs, or more time, depending on the landlord and local rules."],
+      ["Should I respond in writing?", "Yes. Written communication creates a clear record."]
+    ]
+  },
+  {
+    "slug": "car-repair-refund-letter-generator",
+    "name": "Car Repair Refund Letter Generator",
+    "intent": "Request a refund or correction for poor auto repair work, duplicate charges, or unauthorized services.",
+    "category": "Auto Repair",
+    "pain": "Auto repair disputes become stronger when the customer documents the work promised, work completed, and problem remaining.",
+    "recoverable": "$100-$3,000+",
+    "keywords": ["car repair refund letter", "auto repair dispute letter", "mechanic refund request", "bad car repair complaint letter"],
+    "fields": ["Repair shop", "Invoice amount", "Vehicle", "Service date", "Problem"],
+    "template": "I am requesting review and resolution of the auto repair service performed by {company}. The invoice amount was {amount} for my {vehicle} on {chargeDate}. I am requesting refund, correction, or explanation because {reason}. Please respond in writing with the proposed resolution.",
+    "checklist": ["Repair invoice", "Before/after photos", "Diagnostic report", "Messages with shop", "Second opinion estimate"],
+    "faq": [
+      ["Can I ask a mechanic for a refund?", "Yes, especially when work was unauthorized, incomplete, misrepresented, or did not fix the stated problem."],
+      ["What evidence helps an auto repair dispute?", "Invoices, diagnostics, photos, written promises, and a second opinion can help."]
+    ]
+  }
+]
